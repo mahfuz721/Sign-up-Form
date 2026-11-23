@@ -27,9 +27,13 @@ export default function AuthPage() {
     <main className="w-full max-w-md bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl p-6 sm:p-8">
       {/* Brand Icon & Heading */}
       <div className="text-center mb-6">
+<<<<<<< HEAD
         
         </div>
 
+=======
+       
+>>>>>>> da2fb56 (Describe your changes)
         <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
           {activeTab === "login" && "Welcome Back"}
           {activeTab === "signup" && "Create an Account"}
